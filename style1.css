@@ -1,0 +1,9 @@
+table { width: 70%; border-collapse: collapse; }
+
+th, td { border: 1px solid black; padding: 10px; text-align: center; }
+
+th { background-color: blue; color: white; }
+
+/* Striped table */ tr:nth-child(even) { background-color: lightgray; }
+
+tr:nth-child(odd) { background-color: white; }
